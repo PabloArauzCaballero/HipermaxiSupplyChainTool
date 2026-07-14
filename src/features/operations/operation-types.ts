@@ -1,0 +1,2 @@
+export interface OperationField { key: string; label: string; type?: "text" | "number" | "date" | "datetime-local" | "textarea" | "select" | "json"; required?: boolean; options?: string[]; defaultValue?: string }
+export interface OperationSpec { title: string; description: string; endpoint: string; backHref: string; submitLabel: string; headerFields: OperationField[]; lineFields: OperationField[]; lineKey: "detalles" | "items" }
